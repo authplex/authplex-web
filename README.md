@@ -29,6 +29,17 @@ npm run dev             # http://localhost:5173
 | `VITE_AUTHCORE_URL`  | `http://localhost:8080`  | AuthCore server URL  |
 | `VITE_TENANT_ID`     | `default`                | Tenant identifier    |
 
+## AI Agent / M2M Authentication
+
+AuthCore supports machine-to-machine authentication for AI agents and service accounts:
+
+1. **Client Credentials Grant** — agent gets JWT with `POST /token`
+2. **Static API Keys** — non-expiring keys for simpler integrations
+3. **Endpoint Scoping** — restrict agent to specific API paths via JWT `endpoints` claim
+4. **Activity Tracking** — all agent token issuance logged in audit trail
+
+See [AuthCore docs](https://github.com/sai-devulapalli/authCore/docs/SDK_GUIDE.md) for full examples.
+
 ## Build
 
 ```bash

@@ -104,6 +104,16 @@ export class AuthCoreAPI {
     return res.json() as Promise<TokenResponse>
   }
 
+  async generateAgentKey(tenantId: string, clientId: string, apiKey: string): Promise<{api_key: string}> {
+    const res = await fetch(`${this.baseUrl}/tenants/${tenantId}/clients/${clientId}/api-key`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-API-Key': apiKey },
+    })
+    const body = await res.json()
+    if (!res.ok) throw new Error(body?.error?.message || 'Failed to generate API key')
+    return body.data
+  }
+
   async health() {
     const res = await fetch(`${this.baseUrl}/health`)
     return res.json() as Promise<Record<string, unknown>>
