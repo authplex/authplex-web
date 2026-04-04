@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState, useCallback, type ReactNode } from 'react'
-import { api } from '../api/authcore'
+import { api } from '../api/authplex'
 import type { UserInfo } from '../types/auth'
 
 interface AuthState {

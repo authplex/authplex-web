@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { api } from '../api/authcore'
+import { api } from '../api/authplex'
 
 export function Register() {
   const [email, setEmail] = useState('')

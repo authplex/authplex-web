@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
-import { api } from '../api/authcore'
+import { api } from '../api/authplex'
 
 export function PasswordReset() {
   const [step, setStep] = useState<'email' | 'reset'>('email')

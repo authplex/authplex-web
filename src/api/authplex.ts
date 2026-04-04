@@ -1,9 +1,9 @@
 import type { RegisterResponse, Session, TokenResponse, UserInfo } from '../types/auth'
 
-const API_URL = import.meta.env.VITE_AUTHCORE_URL || 'http://localhost:8080'
+const API_URL = import.meta.env.VITE_AUTHPLEX_URL || 'http://localhost:8080'
 const TENANT_ID = import.meta.env.VITE_TENANT_ID || 'default'
 
-export class AuthCoreAPI {
+export class AuthPlexAPI {
   private baseUrl: string
   private tenantId: string
 
@@ -120,4 +120,4 @@ export class AuthCoreAPI {
   }
 }
 
-export const api = new AuthCoreAPI()
+export const api = new AuthPlexAPI()

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
-import { api } from '../api/authcore'
+import { api } from '../api/authplex'
 
 export function OAuthCallback() {
   const [searchParams] = useSearchParams()

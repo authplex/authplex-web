@@ -6,9 +6,9 @@ export function Home() {
 
   return (
     <div className="page home-page">
-      <h1>Welcome to AuthCore Web</h1>
+      <h1>Welcome to AuthPlex Web</h1>
       <p className="subtitle">
-        A modern authentication client for AuthCore -- the headless IAM engine.
+        A modern authentication client for AuthPlex -- the headless IAM engine.
       </p>
 
       {isAuthenticated ? (

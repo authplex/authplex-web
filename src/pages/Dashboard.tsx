@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useAuth } from '../auth/AuthContext'
-import { api } from '../api/authcore'
+import { api } from '../api/authplex'
 import type { UserInfo } from '../types/auth'
 
 export function Dashboard() {

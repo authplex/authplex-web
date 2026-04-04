@@ -11,7 +11,7 @@ export function Layout() {
   return (
     <div className="app">
       <nav className="navbar">
-        <Link to="/" className="nav-brand">AuthCore Web</Link>
+        <Link to="/" className="nav-brand">AuthPlex Web</Link>
         <div className="nav-links">
           <Link to="/">Home</Link>
           {isAuthenticated ? (
